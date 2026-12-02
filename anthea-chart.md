@@ -107,15 +107,26 @@ Age anchors: 14 at 10 · **6 at 30** · 20 at 50 · 10 at 70
 1. **Blood results** — ferritin and TSH, actual numbers.
 2. **The room** — daft.ie/sharing, Dublin. €900–1,500 upfront, roughly the
    same monthly as now.
-3. **The raise** — week of 7 December. Open **€55,000**, floor **€50,000**.
-   Plus the title in writing ("Bid Writer" / "Marketing & Bid Executive") and
-   a bonus tied to the Galway framework award. Currently €45,000.
-   Evidence: **€1,289,000 signed** (SOLAS €615k, LDA €450k sole supplier,
-   Roscommon €140k, EPA €64k, OGCIO €20k), Rank #1 on a €6M framework,
-   all in public OJEU notices. One year of tender writing.
-   Bid writer Dublin €40–50k · bid manager €65–75k.
-   The title matters more than the number — it's the portable asset,
-   in Dublin or Malta.
+3. **The re-grade** — week of 7 December. Currently €45,000.
+   **Not a raise. A re-grade.** A raise comes from the 3% increase budget
+   (~€60/month net). A re-grade is benchmarked against the new role's band.
+   Open with: *"I'd like to talk about re-grading my role rather than a
+   standard increase."*
+
+   Open **€55,000** · floor **€52,000** (~€310–440/month net).
+   Title non-negotiable: "Bid Writer" minimum.
+   Bonus: 0.5% of the Galway award (€9–12k if it lands at €1.8–2.4M).
+
+   **Lead writer on all of it except Trinity (~€40k).**
+   Signed direct contracts, €1,289,000 — SOLAS €615k, LDA €450k sole
+   supplier, Roscommon €140k, EPA €64k, OGCIO €20k. Rank #1 on the Galway
+   €6M framework. All in public OJEU notices. One year of tender writing.
+
+   Benchmarks: bid writer Dublin €40–50k (senior €50–60k) · proposal writer
+   IE avg €65k · bid manager Dublin €65–75k. Marketing exec €45–55k.
+
+   Leverage peaks now: Galway pending, knowledge not yet diffused.
+   The title is the portable asset — Dublin or Malta.
 4. **One weekly thing with people in it.**
 
 Nothing in the chart moves until the second one does.
