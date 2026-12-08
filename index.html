@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Domani 21/04.2009</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one centred column. 56 bars (one per artist) over a glowing teal-and-amber sky, a big birthday headline, one unmissable play button. */
+:root{
+  --ink:#0b1c22;
+  --ink-2:#14303a;
+  --chalk:#f6f1e7;
+  --muted:#a7bcc2;
+  --amber:#ffb45e;
+  --coral:#ff7a59;
+  --amber-ink:#2a1700;
+  --display:'Fraunces',Georgia,serif;
+  --body:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{
+  background:
+    radial-gradient(70% 45% at 85% 0%,rgba(255,180,94,.22),transparent 70%),
+    radial-gradient(60% 40% at 5% 35%,rgba(255,122,89,.12),transparent 70%),
+    radial-gradient(90% 50% at 50% 110%,rgba(46,125,140,.35),transparent 70%),
+    var(--ink);
+  background-attachment:fixed;
+  color:var(--chalk);font-family:var(--body);color-scheme:dark;-webkit-text-size-adjust:100%;
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{min-height:100vh;display:flex;flex-direction:column;justify-content:center;gap:30px;width:100%;max-width:32rem;margin:0 auto;padding:max(32px,env(safe-area-inset-top)) 22px max(32px,env(safe-area-inset-bottom))}
+.kicker{margin:0;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);font-weight:700}
+.bars{display:flex;align-items:flex-end;justify-content:space-between;gap:2px;height:84px}
+.bars i{flex:1;min-width:0;height:100%;border-radius:3px 3px 1px 1px;background:linear-gradient(to top,var(--coral),var(--amber));transform-origin:bottom;transform:scaleY(var(--a,.5));animation:sway var(--d,2.4s) ease-in-out var(--s,0s) infinite alternate;opacity:.95}
+@keyframes sway{from{transform:scaleY(var(--a,.5))}to{transform:scaleY(var(--b,.9))}}
+</style>
+<main class="wrap">
+  <section aria-label="Fifty-six artists, one bar each">
+    <div class="bars" id="bars" aria-hidden="true"></div>
+  </section>
+
+<style>
+.hero h1{margin:8px 0 0;font-family:var(--display);font-weight:600;font-size:clamp(3rem,15.5vw,4.6rem);line-height:.98;letter-spacing:-.01em;text-wrap:balance}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--amber)}
+.song{margin:18px 0 0;font-size:1.1rem;line-height:1.4;color:var(--muted)}
+.song b{color:var(--chalk);font-weight:500}
+</style>
+  <header class="hero">
+    <p class="kicker">Artisti Uniti per l'Abruzzo</p>
+    <h1>Happy <em>30th</em> birthday</h1>
+    <p class="song">Here's a song for the day: <b>Domani 21/04.2009</b></p>
+  </header>
+
+<style>
+.play{display:flex;align-items:center;justify-content:center;gap:14px;width:100%;padding:24px 20px;border-radius:999px;background:linear-gradient(135deg,var(--amber),#ff9a5e);color:var(--amber-ink);font:700 1.3rem/1 var(--body);text-decoration:none;box-shadow:0 10px 34px rgba(255,150,80,.32),inset 0 1px 0 rgba(255,255,255,.4)}
+.play:active{transform:scale(.98)}
+.play:focus-visible{outline:3px solid var(--chalk);outline-offset:4px}
+.play svg{width:44px;height:44px;flex:none;margin:-8px 0}
+.hint{margin:12px 0 0;text-align:center;color:var(--muted);font-size:.92rem}
+.alt{color:var(--chalk);text-underline-offset:3px}
+.alt:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+</style>
+  <section>
+    <a class="play" id="play" href="https://drive.google.com/file/d/1LUhunnpFtjK1njVcGCfvgvsSXU8yBFGy/view?usp=drive_link">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#2a1700"/><circle cx="24" cy="24" r="18" fill="none" stroke="#ffb45e" stroke-opacity=".35"/><circle cx="24" cy="24" r="13.5" fill="none" stroke="#ffb45e" stroke-opacity=".25"/><circle cx="24" cy="24" r="9" fill="#ffb45e"/><path d="M21.5 19.5v9l7.5-4.5z" fill="#2a1700"/></svg>
+      Play the song
+    </a>
+    <p class="hint">Opens the video. Tap play on the next screen.</p>
+    <p class="hint"><a class="alt" href="https://drive.google.com/uc?export=download&amp;id=1LUhunnpFtjK1njVcGCfvgvsSXU8yBFGy">Save it to your phone to keep it playing with the screen off</a></p>
+  </section>
+
+<style>
+.msg{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:24px 24px 26px}
+.msg h2{margin:0 0 8px;font-family:var(--display);font-weight:600;font-size:1.35rem}
+.msg p{margin:0;line-height:1.6;font-size:1.05rem;max-width:65ch}
+</style>
+  <section class="msg" id="message">
+    <h2>A little note</h2>
+    <p id="msg-text">I know this one's your favourite, so it felt right for today. Hope it's a good one.</p>
+  </section>
+
+<style>
+.about{margin:0;color:var(--muted);font-size:.88rem;line-height:1.55;text-align:center}
+</style>
+  <p class="about">Recorded in Milan on 21 April 2009. All proceeds went to the rebuilding of the Conservatorio and the Teatro Stabile in L'Aquila.</p>
+</main>
+<script>
+(function(){
+  var box=document.getElementById('bars');
+  for(var i=0;i<56;i++){
+    var el=document.createElement('i');
+    var a=.22+.5*Math.abs(Math.sin(i*.55)*Math.cos(i*.21));
+    var b=Math.min(1,a+.18+.25*Math.abs(Math.sin(i*1.7)));
+    el.style.setProperty('--a',a.toFixed(2));
+    el.style.setProperty('--b',b.toFixed(2));
+    el.style.setProperty('--d',(1.6+(i%7)*.35).toFixed(2)+'s');
+    el.style.setProperty('--s','-'+((i*.37)%3).toFixed(2)+'s');
+    box.appendChild(el);
+  }
+})();
+</script>
+</body>
+</html>
