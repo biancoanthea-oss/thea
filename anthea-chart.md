@@ -33,7 +33,19 @@ Nothing is being sold.
 | Uranus | 23° Aquarius 21' | 12th, 19' from the Ascendant |
 | Neptune | 8° Aquarius 16' | 12th |
 | Pluto | 15° Sagittarius 14' ℞ | 10th |
+| Chiron | 28° Sagittarius 51' | 10th, 1°09' before the 11th cusp (reads as 11th) |
 | North Node | 11° Cancer 04' | 5th house |
+
+**Placidus cusps (computed, verified):** 1st 23°40' Aquarius · 2nd 8°24' Aries ·
+3rd 12°26' Taurus · 4th 7°53' Gemini · 5th 0°00' Cancer · 6th 23°15' Cancer ·
+7th 23°40' Leo · 8th 8°24' Libra · 9th 12°26' Scorpio · 10th 7°53' Sagittarius ·
+11th 0°00' Capricorn · 12th 23°15' Capricorn. Pisces intercepted in the 1st,
+Virgo in the 7th.
+
+- **Money (2nd) is ruled by Mars**, not Jupiter. The loop: Venus rules the 3rd
+  and sits in the 2nd; Mars rules the 2nd and sits in the 10th; Jupiter rules
+  the 10th and sits in the 3rd.
+- Chiron quincunx Moon (2°11') and Saturn (1°22'). Not conjunct Mars (9° apart).
 
 ### The things that matter
 
@@ -49,8 +61,8 @@ Nothing is being sold.
   freedom, permanently.
 - **Mercury square Pluto, 1°19'.** The 2am brain. Thinking that circles.
 - **Two exaltations** — Sun and Moon. Most charts have none.
-- **Six empty houses** (average). Five of the six are ruled by exalted or
-  angular planets.
+- **Six empty houses** (average). Four of the six (4th, 6th, 7th, 9th) are
+  ruled by exalted or angular planets; the 8th and 11th are not.
 - **7th house:** empty, Leo cusp, ruled by the **exalted Sun**.
 
 ---
