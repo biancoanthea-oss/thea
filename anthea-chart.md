@@ -70,7 +70,8 @@ Virgo in the 7th.
 ## MATRIX OF DESTINY
 
 Corners **11, 3, 3, 17** · Centre **7** (the Chariot) · Inner **14, 6, 20, 10**
-Karmic tail **15-7-10** · Love line **22** (the Fool) · Money **8** (Justice)
+Karmic tail **6-5-17** (the Lovers, the Hierophant, the Star) · Love line **22** (the Fool) · Money **8** (Justice)
+*Karmic tail corrected on 29 Dec 2026; it was wrongly listed as 15-7-10. Bottom corner 17; 17 + centre 7 = 24 → 6; 17 + 6 = 23 → 5. Written inner-middle-outer, the same way tails like "9-15-6" are written.*
 Life path **8**
 
 **Yearly arcana**
